@@ -1,0 +1,1 @@
+Connect / API Gateway / Comprehend / Lambda / Dynamo DB / Kinesis Data Stream / Kinesis Video Streams / Transcribe / Simple Notification Services / Secrets Manager / S3 / Poly / EC2 / Lex / Cloudwatch / Cloud Formation / Sagemaker Personalize / Twilio SMS / Identity and Access Management
