@@ -1,4 +1,4 @@
-Project #1 - Employee salary predictions using Linear Learner
+Project #1 - Employee salary predictions using Linear Learner (simple linear regression)
 
 * The objective of this case study is to predict the employee salary based on the number of years of experience.
 * In simple linear regression, we predict the value of one variable Y based on another variable X.
