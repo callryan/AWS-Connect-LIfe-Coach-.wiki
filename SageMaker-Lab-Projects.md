@@ -1,12 +1,8 @@
 Project #1 - Employee salary predictions using Linear Learner
 
+* The objective of this case study is to predict the employee salary based on the number of years of experience.
+* In simple linear regression, we predict the value of one variable Y based on another variable X.
+* X is called the independent variable and Y is called the dependent variable.
+* Why simple? Because it examines relationship between two variables only.
+* Why linear? when the independent variable increases (or decreases), the dependent variable increases (or decreases) in a linear fashion.
 
-Project #2. - Medical insurance premium prediction
-
-Project #3 - Retail sales prediction using XGBoost (Regression)
-
-Project #4 - Predict Cardiovascular disease using PCA & XGBoost
-
-Project #5 - Deep learning for traffic sign classification 
-
-Project #6 - SageMaker DeepDive and AutoML
