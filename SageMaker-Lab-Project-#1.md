@@ -6,5 +6,5 @@ Project #1 - Employee salary predictions using Linear Learner (simple linear reg
 * Why simple? Because it examines relationship between two variables only.
 * Why linear? when the independent variable increases (or decreases), the dependent variable increases (or decreases) in a linear fashion.
 [Project #1 Jupyter Notebook] 
-
+https://d-bldck7bpqlsz.studio.us-east-1.sagemaker.aws/jupyter/default/lab?sagemaker-share-id=4zSU7c3tNdol3Ptuq6ljoo4gUnn_f_140PnXawT0eRc%3D
 
